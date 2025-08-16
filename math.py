@@ -1,0 +1,12 @@
+
+
+
+  a = 200
+  b = 33
+
+  if b > a:
+    print("b is grater thjan a")
+  else:
+    print("b is less than a")
+    print ("a is gretaer than b")
+    
